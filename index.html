@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUBG Gaming | TikTok Channel</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #111827);
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #22c55e;
+      text-shadow: 0 0 15px #22c55e;
+    }
+    header p {
+      margin-top: 10px;
+      color: #cbd5f5;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(0,0,0,0.6);
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 25px rgba(34,197,94,0.25);
+    }
+    .card h2 {
+      color: #a855f7;
+      margin-bottom: 10px;
+    }
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+    .btn {
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #22c55e, #a855f7);
+      color: #000;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #22c55e;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>  <header>
+    <h1>gTRIX Pubg Player</h1>
+    <p>Pro PUBG Gameplay | TikTok Channel</p>
+  </header>  <div class="container"><div class="card">
+  <h2>About Me | عن القناة</h2>
+  <p>
+    🎮 PUBG Mobile gamer sharing intense gameplay, highlights, and tips on TikTok.<br><br>
+    🎮 لاعب PUBG Mobile بنشر جيم بلاي احترافي، لقطات قوية ونصايح على تيك توك.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Content | المحتوى</h2>
+  <p>
+    🔥 Clutches – Montages – Solo<br>
+    🔥 سولو - مونتاج – لحظات حماسية
+  </p>
+</div>
+
+<div class="card">
+  <h2>
+  كود الحساسية بالأسفل ♥Follow Me | تابعني</h2>
+  <div class="buttons">
+    <a class="btn" href="https://www.tiktok.com/@trixstar?_r=1&_t=ZS-93SMDINGp5U" target="_blank">TikTok</a>
+    <a class="btn" href="#">Contact</a>
+  </div>
+</div>
+
+  </div>  <footer>
+    © 2026 PUBG Gaming | All Rights Reserved
+  </footer></body>
+<div class="card">
+  <h2>Sensitivity Code | كود حساسية PUBG</h2>
+
+  <p>
+    🎯 Use this sensitivity code for high stability & recoil control.<br>
+    🎯 استخدم كود الحساسية ده لثبات عالي وتحكم ممتاز في الارتداد.
+  </p>
+
+  <div id="sensCode" style="
+    background:#020617;
+    border:1px dashed #22c55e;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-size:1.1rem;
+    color:#22c55e;
+    margin-top:15px;
+  ">
+    1-7592-1034-0972-3905-667
+  </div>
+
+  <div style="text-align:center; margin-top:15px;">
+    <button id="copyBtn" class="btn" onclick="copyCode()">
+      📋 Copy Code
+    </button>
+  </div>
+
+  <p id="copyMsg" style="
+    margin-top:10px;
+    font-size:0.9rem;
+    color:#22c55e;
+    text-align:center;
+    display:none;
+  ">
+    ✅ Code copied successfully!
+  </p>
+
+  <p style="
+    margin-top:8px;
+    font-size:0.85rem;
+    color:#94a3b8;
+    text-align:center;
+  ">
+    🔢 Copied <span id="copyCount">0</span> times
+  </p>
+</div>
+
+<script>
+  // تحميل العداد المحفوظ
+  let count = localStorage.getItem("copyCounter");
+  if (!count) {
+    count = 0;
+    localStorage.setItem("copyCounter", 0);
+  }
+  document.getElementById("copyCount").innerText = count;
+
+  function copyCode() {
+    const text = document.getElementById("sensCode").innerText;
+    const btn = document.getElementById("copyBtn");
+    const msg = document.getElementById("copyMsg");
+
+    // نسخ مضمون
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    document.body.appendChild(textarea);
+    textarea.select();
+    textarea.setSelectionRange(0, 99999);
+    document.execCommand("copy");
+    document.body.removeChild(textarea);
+
+    // زيادة العداد
+    count++;
+    localStorage.setItem("copyCounter", count);
+    document.getElementById("copyCount").innerText = count;
+
+    // شكل الزر
+    btn.innerText = "✔ Copied";
+    btn.style.background = "linear-gradient(135deg, #22c55e, #16a34a)";
+    btn.style.color = "#000";
+
+    msg.style.display = "block";
+
+    setTimeout(() => {
+      btn.innerText = "📋 Copy Code";
+      btn.style.background = "linear-gradient(135deg, #22c55e, #a855f7)";
+      msg.style.display = "none";
+    }, 2500);
+  }
+</script>
+</html>
